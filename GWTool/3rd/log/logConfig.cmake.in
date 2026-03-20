@@ -1,0 +1,10 @@
+# 指定库的名称和版本
+set(LOG_VERSION @LOG_VERSION@)
+set(LOG_LIBRARIES log)
+
+# 设置库的安装路径
+set(LOG_INSTALL_DIR "@CMAKE_INSTALL_PREFIX@")
+
+# 导出变量供其他项目使用
+set(LOG_INCLUDE_DIRS "${LOG_INSTALL_DIR}/include" "${LOG_INSTALL_DIR}/include/log")
+
